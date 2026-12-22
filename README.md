@@ -11,3 +11,5 @@ the idea is you throw ARGUS(p) on a usb drive, plug it into an admin machine on 
 every update i push to ARGUS, il push to ARGUS(p). (not at the same time obviously, it will likely be an update or two behind)
 
 AND its gonna be open source 👀👀👀👀👀👀👀
+
+i got like 6 more planned updates before 1.0 so stay tuned
